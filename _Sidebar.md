@@ -1,1 +1,2 @@
-* [Controller](Controller)
+* **[Controller](Controller)**
+* **[OpenHAB](OpenHAB)**
