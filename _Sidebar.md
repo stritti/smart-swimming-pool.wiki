@@ -1,1 +1,1 @@
-* (Controller)[Controller]
+* [Controller](Controller)
