@@ -10,5 +10,6 @@
 
 * [Water Quality Monitoring Using MKR1000 and ARTIK Cloud](https://www.instructables.com/id/Water-Quality-Monitoring-Using-MKR1000-and-ARTIK-C/)
 
+* [Build Your Own Spa or Pool Monitor](https://www.instructables.com/id/Build-Your-Own-Spa-or-Pool-Monitor/)
 
 > Feel free to add your own project!
