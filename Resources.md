@@ -12,4 +12,6 @@
 
 * [Build Your Own Spa or Pool Monitor](https://www.instructables.com/id/Build-Your-Own-Spa-or-Pool-Monitor/)
 
+* [Custom Pool Controller - Arduino and Raspberry Pi](https://www.instructables.com/id/Custom-Pool-Controller-Arduino-and-Raspberry-Pi-No/)
+
 > Feel free to add your own project!
