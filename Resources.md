@@ -7,4 +7,8 @@
 * [Pool Monitoring Application for ESP32.](https://github.com/DavidAntliff/esp32-poolmon)
 
 * [Arduino Swimming Pool Cloud Monitoring](https://www.instructables.com/id/Swimming-Pool-Monitoring/)
+
+* [Water Quality Monitoring Using MKR1000 and ARTIK Cloud](https://www.instructables.com/id/Water-Quality-Monitoring-Using-MKR1000-and-ARTIK-C/)
+
+
 > Feel free to add your own project!
