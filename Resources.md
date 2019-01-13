@@ -14,4 +14,6 @@
 
 * [Custom Pool Controller - Arduino and Raspberry Pi](https://www.instructables.com/id/Custom-Pool-Controller-Arduino-and-Raspberry-Pi-No/)
 
+* [Poupool - The swimming pool controller](https://github.com/lostcontrol/poupool)
+
 > Feel free to add your own project!
