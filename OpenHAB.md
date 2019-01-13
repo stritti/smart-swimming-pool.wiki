@@ -1,0 +1,1 @@
+The controller is connected using MQTT to openHab.
