@@ -16,4 +16,6 @@
 
 * [Poupool - The swimming pool controller](https://github.com/lostcontrol/poupool)
 
+* [Solar heating swimming pool controller.](https://github.com/mgf909/PoolController_mqtt)
+
 > Feel free to add your own project!
