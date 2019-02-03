@@ -20,4 +20,6 @@
 
 * [Swimming pool Automate](https://github.com/lionelmichaud/SwimminpoolAutomate32)
 
+* [Poolsteuerung mit FHEM](https://baublog.ozerov.de/poolsteuerung-mit-fhem/)
+
 > Feel free to add your own project!
