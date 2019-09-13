@@ -1,1 +1,1 @@
-Welcome to the smart-swimming-pool wiki!
+Moved to https://github.com/smart-swimmingpool/smart-swimmingpool/wiki
