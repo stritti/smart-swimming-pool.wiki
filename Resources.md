@@ -1,1 +1,1 @@
-Moved: https://github.com/smart-swimmingpool/smart-swimmingpool/wiki/Ressources
+Moved: https://github.com/smart-swimmingpool/smart-swimmingpool/wiki/Resources
